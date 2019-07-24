@@ -1,4 +1,4 @@
 Welcome to the Novi-za-sajt wiki!
 
 
-[[Home123]]
+[[123]]
